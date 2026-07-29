@@ -1,0 +1,6 @@
+{
+  "name": "Neon Shooter",
+  "description": "ネオン風ダークテーマの縦スクロールシューティングゲーム",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
